@@ -1,4 +1,3 @@
-## Discord Setup
 
 You will need to do some basic setup on the Discord side of things.
 
