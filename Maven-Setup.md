@@ -1,1 +1,0 @@
-Check pom.xml file in the repository files for dependencies.
